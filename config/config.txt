@@ -1,3 +1,16 @@
-# هر خط یک کانفیگ — نمونه‌ها کار نمی‌کنند، کانفیگ عمومی خودت را جایگزین کن
+# Mardin config — هر کانفیگ زیر سربرگ کشور خودش قرار می‌گیرد.
+# کاربر فقط کشور را انتخاب می‌کند و کانفیگ‌ها را نمی‌بیند.
+# فرمت سربرگ:  # <پرچم> <نام فارسی> | <English name>
+# هر خط یک کانفیگ: vless / vmess / trojan / ss / hysteria2
+# مثال‌های زیر ساختگی‌اند و کار نمی‌کنند؛ کانفیگ واقعی را جایگزین کن.
+# هشدار: این ریپو عمومی است؛ لینک ساب خصوصی را اینجا نگذار.
+
+# 🇩🇪 آلمان | Germany
 # vless://UUID@HOST:PORT?security=tls&type=ws&path=/PATH#Germany-1
+# hysteria2://PASSWORD@HOST:PORT?sni=HOST&obfs=salamander&obfs-password=OBFS#Germany-2
+
+# 🇳🇱 هلند | Netherlands
 # ss://BASE64@HOST:PORT#Netherlands-1
+
+# 🇸🇪 سوئد | Sweden
+hysteria2://6833ea4c9d234a3fb782b5a5f271cd71@datapip.awsclod.ir:48419?sni=datapip.awsclod.ir&obfs=salamander&obfs-password=pkle1j0cjl35vdm6#Sweden-1
