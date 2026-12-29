@@ -6,11 +6,10 @@
 # هشدار: این ریپو عمومی است؛ لینک ساب خصوصی را اینجا نگذار.
 
 # 🇩🇪 آلمان | Germany
-# vless://UUID@HOST:PORT?security=tls&type=ws&path=/PATH#Germany-1
-# hysteria2://PASSWORD@HOST:PORT?sni=HOST&obfs=salamander&obfs-password=OBFS#Germany-2
+vless://edcd17d5-0fe9-46ac-8a07-892798a70205@172.66.45.21:2083?encryption=none&security=tls&sni=8qv7JC3J0etosMWvi6l-S1.paGeS.DEv&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=ws&host=8qv7jc3j0etosmwvi6l-s1.pages.dev&path=%2Fvl%2FqPYMV2sF0GcdInkAb2gbpnZoqKNPs6lO%3Fed%3D2560#M1%20Domain%20sporting.org%20%3B%20Port%3A%202084
 
 # 🇳🇱 هلند | Netherlands
-# ss://BASE64@HOST:PORT#Netherlands-1
+trojan://u%3AsUmMGIOc-r%40%24KL%3A@188.114.97.3:2087?security=tls&sni=6Rg67GMo4jft-vVZ.paGEs.DeV&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=ws&host=6rg67gmo4jft-vvz.pages.dev&path=%2Ftr%2F2PIuC4fizedttz9Wkz163Th6vR%3Fed%3D2560#M-port%3A2087
 
 # 🇸🇪 سوئد | Sweden
 hysteria2://6833ea4c9d234a3fb782b5a5f271cd71@datapip.awsclod.ir:48419?sni=datapip.awsclod.ir&obfs=salamander&obfs-password=pkle1j0cjl35vdm6#kjhknl%7C%F0%9F%93%8A19.53GB%7C%E2%8F%B330D
