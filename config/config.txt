@@ -1,0 +1,3 @@
+# هر خط یک کانفیگ — نمونه‌ها کار نمی‌کنند، کانفیگ عمومی خودت را جایگزین کن
+# vless://UUID@HOST:PORT?security=tls&type=ws&path=/PATH#Germany-1
+# ss://BASE64@HOST:PORT#Netherlands-1
