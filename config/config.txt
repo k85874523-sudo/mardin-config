@@ -13,4 +13,4 @@
 # ss://BASE64@HOST:PORT#Netherlands-1
 
 # 🇸🇪 سوئد | Sweden
-hysteria2://6833ea4c9d234a3fb782b5a5f271cd71@datapip.awsclod.ir:48419?sni=datapip.awsclod.ir&obfs=salamander&obfs-password=pkle1j0cjl35vdm6#Sweden-1
+hysteria2://6833ea4c9d234a3fb782b5a5f271cd71@datapip.awsclod.ir:48419?sni=datapip.awsclod.ir&obfs=salamander&obfs-password=pkle1j0cjl35vdm6#kjhknl%7C%F0%9F%93%8A19.53GB%7C%E2%8F%B330D
