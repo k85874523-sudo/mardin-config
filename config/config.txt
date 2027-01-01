@@ -22,3 +22,6 @@ vless://344d74d2-a0c7-4153-b5e8-d213771f6167@perplexity.ai:8443?encryption=mlkem
 
 # US آمریکا | United States
 vless://344d74d2-a0c7-4153-b5e8-d213771f6167@188.114.99.0:8443?encryption=mlkem768x25519plus.native.0rtt.mk-Ghe5mEqyBu0IdBYJfAgVaiL3NiFY3B-WtmnLKjD4&flow=xtls-rprx-vision&security=tls&sni=a.subgift.cv&fp=unsafe&alpn=http%2F1.1&dialMode=Decoy222.auto.chatgpt.com&type=ws&host=a.subgift.cv&path=%2Ft.me-SubGift#M%20m%20-%20Sni%20Spoofing%20%F0%9F%87%BA%F0%9F%87%B8
+
+# ✈️ پروکسی تلگرام ۱ | Proxy Telegram 1
+https://t.me/proxy?server=noron.talebi.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09
