@@ -15,7 +15,6 @@ vless://344d74d2-a0c7-4153-b5e8-d213771f6167@188.114.99.0:443?encryption=mlkem76
 hysteria2://6833ea4c9d234a3fb782b5a5f271cd71@datapip.awsclod.ir:48419?sni=datapip.awsclod.ir&obfs=salamander&obfs-password=pkle1j0cjl35vdm6#kjhknl%7C%F0%9F%93%8A19.53GB%7C%E2%8F%B330D
 
 # 🇸🇪 3سوئد | Sweden3
-
 vless://3b923668-e2cf-4f44-aeba-f51522ca5e1d@188.114.99.0:8443?encryption=mlkem768x25519plus.native.0rtt.mk-Ghe5mEqyBu0IdBYJfAgVaiL3NiFY3B-WtmnLKjD4&flow=xtls-rprx-vision&security=tls&sni=night.subgift.cv&fp=unsafe&alpn=http%2F1.1&dialMode=Decoy222.auto.chatgpt.com&type=ws&host=night.subgift.cv&path=%2Ft.me-SubGift#A%202%20%F0%9F%87%B8%F0%9F%87%AA
 
 # GB بریتانیای کبیر | Great Britain
