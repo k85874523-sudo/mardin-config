@@ -1,0 +1,3 @@
+# Mardin Soar configs
+# هر کانفیگ Soar را در یک خط جدا بگذارید. مثال:
+# soar://t.example.com?pk=PUBLIC_KEY&country=ir
